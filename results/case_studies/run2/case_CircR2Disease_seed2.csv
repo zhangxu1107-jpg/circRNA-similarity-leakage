@@ -1,0 +1,17 @@
+dataset,seed,protocol,disease,n_known,top10,top30,top50,chance_top30,AUROC_known_vs_rest,median_rank_known,seconds
+CircR2Disease,2,leaky,Bladder cancer,18,3,3,3,0.92,0.8089359200470311,138.5,812
+CircR2Disease,2,clean,Bladder cancer,18,1,2,2,0.92,0.36326670585929843,422.5,810
+CircR2Disease,2,leaky,Colorectal cancer,31,3,6,7,1.59,0.9081751484802608,79.0,890
+CircR2Disease,2,clean,Colorectal cancer,31,4,6,6,1.59,0.3782461860952603,432.0,792
+CircR2Disease,2,leaky,Diabetes retinopathy,15,8,15,15,0.77,0.9927485380116959,9.0,814
+CircR2Disease,2,clean,Diabetes retinopathy,15,1,1,1,0.77,0.4694736842105263,332.0,886
+CircR2Disease,2,leaky,Esophageal squamous cell carcinoma,34,1,2,2,1.74,0.2655599444859613,466.5,884
+CircR2Disease,2,clean,Esophageal squamous cell carcinoma,34,2,2,2,1.74,0.20980570086473788,456.5,811
+CircR2Disease,2,leaky,Glioblastoma,13,1,1,1,0.67,0.22982786444324904,484.0,887
+CircR2Disease,2,clean,Glioblastoma,13,1,1,1,0.67,0.28711672942442173,452.0,814
+CircR2Disease,2,leaky,Glioma,31,0,1,2,1.59,0.2661581460347036,475.0,903
+CircR2Disease,2,clean,Glioma,31,1,1,1,1.59,0.20571794573192034,523.0,870
+CircR2Disease,2,leaky,Hepatoblastoma,17,0,0,0,0.87,0.6382042253521126,215.0,910
+CircR2Disease,2,clean,Hepatoblastoma,17,0,0,0,0.87,0.0,577.0,902
+CircR2Disease,2,leaky,Hepatocellular carcinoma,19,10,17,18,0.97,0.9895852705969872,10.0,817
+CircR2Disease,2,clean,Hepatocellular carcinoma,19,4,6,6,0.97,0.6419471824437418,295.0,733

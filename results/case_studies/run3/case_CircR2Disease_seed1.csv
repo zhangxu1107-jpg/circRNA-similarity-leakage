@@ -1,0 +1,17 @@
+dataset,seed,protocol,disease,n_known,top10,top30,top50,chance_top30,AUROC_known_vs_rest,median_rank_known,seconds
+CircR2Disease,1,leaky,Multiple sclerosis,10,0,0,1,0.51,0.5387826086956522,302.5,857
+CircR2Disease,1,clean,Multiple sclerosis,10,0,0,0,0.51,0.4528695652173913,308.5,800
+CircR2Disease,1,leaky,Osteosarcoma,19,0,0,4,0.97,0.4241677515343128,415.0,806
+CircR2Disease,1,clean,Osteosarcoma,19,0,0,0,0.97,0.5410079970243631,299.0,787
+CircR2Disease,1,leaky,Pancreatic cancer,12,1,4,11,0.62,0.9277923211169284,32.5,805
+CircR2Disease,1,clean,Pancreatic cancer,12,0,1,1,0.62,0.2579261198371146,528.5,875
+CircR2Disease,1,leaky,Pancreatic ductal adenocarcinoma,13,1,1,1,0.67,0.3874394835933297,395.0,876
+CircR2Disease,1,clean,Pancreatic ductal adenocarcinoma,13,1,1,1,0.67,0.4406939214631522,362.0,810
+CircR2Disease,1,leaky,Papillary thyroid carcinoma,16,0,1,1,0.82,0.6733304042179262,208.5,811
+CircR2Disease,1,clean,Papillary thyroid carcinoma,16,0,0,0,0.82,0.12510984182776802,577.5,897
+CircR2Disease,1,leaky,Pulmonary tuberculosis,13,0,0,0,0.67,0.5197686928456159,289.0,819
+CircR2Disease,1,clean,Pulmonary tuberculosis,13,0,0,0,0.67,0.32470414201183434,384.0,820
+CircR2Disease,1,leaky,Rheumatoid arthritis,11,0,0,0,0.56,0.8542128603104212,91.0,813
+CircR2Disease,1,clean,Rheumatoid arthritis,11,0,1,1,0.56,0.35152043078872347,433.0,815
+CircR2Disease,1,leaky,Tuberculosis,11,0,0,0,0.56,0.8911149825783972,69.0,835
+CircR2Disease,1,clean,Tuberculosis,11,0,0,0,0.56,0.32578397212543553,393.0,870

@@ -1,0 +1,7 @@
+dataset,seed,protocol,disease,n_known,top10,top30,top50,chance_top30,AUROC_known_vs_rest,median_rank_known,seconds
+CircR2Disease,2,leaky,Breast cancer,48,3,4,5,2.46,0.1351838919925512,561.5,803
+CircR2Disease,2,clean,Breast cancer,48,1,3,4,2.46,0.1216441651148355,549.5,823
+CircR2Disease,2,leaky,Gastric cancer,54,4,5,5,2.77,0.3277533654181488,433.5,883
+CircR2Disease,2,clean,Gastric cancer,54,1,3,3,2.77,0.10404896421845575,558.5,812
+CircR2Disease,2,leaky,Lung cancer,6,1,1,1,0.31,0.9018422567645366,65.5,795
+CircR2Disease,2,clean,Lung cancer,6,0,0,1,0.31,0.735895221646517,181.5,867
