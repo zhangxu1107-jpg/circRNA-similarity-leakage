@@ -1,0 +1,60 @@
+active pulmonary tuberculosis
+acute myeloid leukemia
+Alzheimer's disease
+angiogenesis
+arsenic poisoning; arsenite-induced skin oncogenesis
+atherosclerosis
+basal cell carcinoma
+bladder cancer
+bladder carcinoma
+breast cancer
+breast carcinoma
+cancer
+cardiovascular disease
+carotid plaque rupture and stroke
+cervical carcinoma
+clear cell renal cell carcinoma
+colon cancer
+colorectal cancer
+coronary artery disease
+depression
+diabetes mellitus
+diabetes mellitus correlated vasculopathy
+diabetic retinopathy
+Duchenne muscular dystrophy
+esophageal cancer
+esophageal squamous cell carcinoma
+gastric cancer
+glioma
+hepatic steatosis
+hepatocellular carcinoma
+Hirschsprung's disease
+hypertension
+hypopharyngeal squamous cell carcinoma
+hypoxia
+intervertebral disc degeneration
+leukoaraiosis
+liver cancer
+lung adenocarcinoma
+lung cancer
+major depressive disorder
+maternal aging
+melanoma
+Moyamoya disease
+multiple sclerosis
+neuroinflammatory disorders
+non small cell lung cancer
+oral squamous cell carcinomas
+osteoarthritis
+osteosarcoma
+papillary thyroid carcinoma
+photoaging
+pre-eclampsia
+prostate cancer
+retinal vascular dysfunction
+rheumatoid arthritis
+stage III gastric cancer
+T cell ageing and global immunosenescence
+triple negative breast cancer
+type 2 diabetes mellitus
+vascular dysfunction; high glucose and hypoxia stress

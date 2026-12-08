@@ -1,0 +1,6 @@
+dataset,raw_records,circRNAs,diseases,associations,paper_table1,pct_circ_one_assoc
+circ2Disease,273,249,60,270,237 / 60 / 273,94.0
+circAtlas,793,718,99,792,776 / 110 / 854,95.5
+circFunBase,2984,2597,67,2984,2597 / 64 / 2984,89.3
+circR2Disease2.0,3854,2776,274,3515,3077 / 307 / 4201,85.1
+circRNA-disease,333,315,40,331,331 / 48 / 354,96.5

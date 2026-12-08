@@ -1,0 +1,99 @@
+Acne
+Active pulmonary tuberculosis
+Acute Lymphoblastic Leukemia
+Acute myeloid leukemia
+Alzheimers disease
+Apoptosis of aortic smooth muscle cells
+Atherosclerosis
+Basal cell carcinoma
+Bladder cancer
+Breast cancer
+Cardiovascular disease
+Carotid disease and ischemic stroke
+Celebral development
+Cervical cancer
+Cervical carcinoma
+Cholangiocarcinoma
+chronic thromboembolic pulmonary hypertension
+Clear cell renal cell carcinoma
+Colon cancer
+Colorectal cancer
+Coronary artery disease
+Cutaneous squamous cell carcinoma
+Diabetes mellitus
+Diabetes retinopathy
+Digestive System Neoplasm
+Dilated cardiomyopathy
+Early-Stage Lung Adenocarcinoma
+Endometrial cancer
+Epithelial Ovarian carcinoma
+Esophageal cancer
+Esophageal squamous cell carcinoma
+Essential hypertension
+Facet joint osteoarthritis
+Gastric cancer
+Gestational diabetes mellitus
+Glaucoma-induced retinal neurodegeneration
+Glioblastoma
+"Glioblastoma,Non-small cell lung cancer"
+Heart disease
+Heart failure
+Hematopoiesis
+Hepatic steatosis
+Hepatoblastoma
+Hepatocellular carcinoma
+Herpes Simplex Virus1 Infection
+Hirschsprung disease
+Hypertension
+Hypopharyngeal squamous cell carcinoma
+Immunosenescence
+Infantile Hemangioma(IH)
+Intervertebral disc degeneration
+Intestinal injury and repair
+Intracranial aneurysms
+Ischaemic heart disease
+Kidney clear cell carcinoma
+Laryngeal squamous cell cancer tissues
+Leukoaraiosis
+Liver cancer
+Lung adenocarcinoma
+Lung cancer
+Lupus nephritis
+Major depressive disorder
+Malignant melanoma
+Moyamoya disease
+Multiple sclerosis
+Multiple system atrophy
+Myocardial infarction
+Myocardial senescence
+Non-small cell lung cancer
+Non-Small cell Lung Cancer tumorigenesis
+Oral squamous cell carcinoma
+Osteoarthritis
+Osteosarcoma
+Ovarian endometriosis
+Pancreatic cancer
+Pancreatic ductal adenocarcinoma
+Papillary thyroid carcinoma
+"Papillary thyroid carcinoma,Basal cell carcinoma"
+PDLSC osteogenis
+polarized macrophages
+Postmenopausal Osteoporosis
+Pre-Eclampsia(PE)
+Primary Biliary Cholangitis
+Primary great saphenous vein varicosities
+Prostate adenocarcinoma
+Prostate cancer
+Pulmonary tuberculosis
+Radiation-induced liver fibrosis
+radioresistant esophageal cancer cells
+Repeated implantation failure
+Rheumatoid arthritis
+Systemic lupus erythematosus
+T2DM with depression
+Temporal Lobe Epilepsy
+Thoracic aortic dissection
+Triple negative breast cancer
+Tuberculosis
+Type2 diabetes mellitus
+vascular endothelial dysfunction

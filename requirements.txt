@@ -1,0 +1,10 @@
+# GraphCDA runs (graphcda_*.py): Python 3.10 with
+torch==2.0.1
+torch_geometric==2.3.1
+numpy==1.26.4
+pandas==2.0.3
+scikit-learn==1.3.2
+scipy
+# data building, baselines, KATZHCDA variant and figures additionally use
+openpyxl
+matplotlib

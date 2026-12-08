@@ -1,0 +1,48 @@
+active pulmonary tuberculosis
+acute myeloid leukemia
+alzheimer
+atherosclerosis
+Avian leukosis virus subgroup
+basal cell carcinoma
+bladder cancer
+breast cancer
+cardiac fibroblasts
+cardiac senescence
+cardiovascular diseases
+carotid disease and ischemic stroke
+cervical cancer
+chronic thromboembolic pulmonary hypertension
+clear cell renal cell carcinoma
+colorectal cancer
+coronary artery disease
+cutaneous squamous cell carcinoma
+diabetes mellitus
+diabetic myocardial fibrosis
+esophageal squamous cell carcinoma
+gastric cancer
+glioma
+hepatocellular carcinoma
+Hirschsprung disease
+hypertensive
+hypopharyngeal squamous cell carcinoma
+laryngeal squamous cell cancer
+leukemia
+liver cancer
+liver fibrosis
+lung cancer
+major depressive disorder
+melanoma
+moyamoya
+multiple sclerosis
+myocardial infarction
+oral squamous cell carcinomas
+osteoarthritis
+osteosarcoma
+pancreatic ductal adenocarcinoma
+papillary thyroid carcinoma
+pathological hypertrophy and heart failure
+polarized macrophages
+prostate cancer
+radioresistant esophageal cancer cells
+rheumatoid arthritis
+vascular endothelial dysfunction

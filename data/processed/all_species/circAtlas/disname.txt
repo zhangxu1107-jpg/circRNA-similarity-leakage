@@ -1,0 +1,112 @@
+Acne
+Active pulmonary tuberculosis
+Acute ischemic stroke
+Acute Lymphoblastic Leukemia
+Acute myeloid leukemia
+Acute respiratory distress syndrome
+Alzheimers disease
+Apoptosis of aortic smooth muscle cells
+Atherosclerosis
+Avian leukosis virus subgroup
+Basal cell carcinoma
+Bladder cancer
+Breast cancer
+Cardiovascular disease
+Carotid disease and ischemic stroke
+Celebral development
+Cerebral ischemia-reperfusion injury
+Cervical cancer
+Cervical carcinoma
+Cholangiocarcinoma
+chronic thromboembolic pulmonary hypertension
+Clear cell renal cell carcinoma
+Colon cancer
+Colorectal cancer
+Coronary artery disease
+Cutaneous squamous cell carcinoma
+Diabetes mellitus
+Diabetes retinopathy
+Diabetic myocardial fibrosis
+Digestive System Neoplasm
+Dilated cardiomyopathy
+Early-Stage Lung Adenocarcinoma
+Endometrial cancer
+Epithelial Ovarian carcinoma
+Esophageal cancer
+Esophageal squamous cell carcinoma
+Essential hypertension
+Facet joint osteoarthritis
+Gastric cancer
+Gestational diabetes mellitus
+Glaucoma-induced retinal neurodegeneration
+Glioblastoma
+"Glioblastoma,Non-small cell lung cancer"
+Heart disease
+Heart failure
+Hematopoiesis
+Hepatic steatosis
+Hepatoblastoma
+Hepatocellular carcinoma
+Herpes Simplex Virus1 Infection
+Hirschsprung disease
+Hypertension
+Hypertrophic cardiomyopathy
+Hypopharyngeal squamous cell carcinoma
+Immunosenescence
+Infantile Hemangioma(IH)
+Intervertebral disc degeneration
+Intestinal injury and repair
+Intracranial aneurysms
+Ischaemic heart disease
+Ischemic brain after stroke
+Kidney clear cell carcinoma
+Laryngeal squamous cell cancer tissues
+Lead-induced neuronal cell apoptosis
+Leukoaraiosis
+Liver cancer
+Liver ischemia/reperfusion(I/R)injury
+Lung adenocarcinoma
+Lung cancer
+Lupus nephritis
+Major depressive disorder
+Malignant melanoma
+Moyamoya disease
+Multiple sclerosis
+Multiple system atrophy
+Myocardial infarction
+Myocardial infarction induced heart failure
+Myocardial senescence
+Neuropathic pain
+Non-small cell lung cancer
+Non-Small cell Lung Cancer tumorigenesis
+Nonalcoholic steatohepatitis
+Oral squamous cell carcinoma
+Osteoarthritis
+Osteosarcoma
+Ovarian endometriosis
+Pancreatic cancer
+Pancreatic ductal adenocarcinoma
+Papillary thyroid carcinoma
+"Papillary thyroid carcinoma,Basal cell carcinoma"
+PDLSC osteogenis
+polarized macrophages
+Postmenopausal Osteoporosis
+Pre-Eclampsia(PE)
+Primary Biliary Cholangitis
+Primary great saphenous vein varicosities
+Prostate adenocarcinoma
+Prostate cancer
+Pulmonary tuberculosis
+Radiation-induced liver fibrosis
+radioresistant esophageal cancer cells
+Repeated implantation failure
+Rheumatoid arthritis
+Silicosis
+Systemic lupus erythematosus
+T2DM with depression
+Temporal Lobe Epilepsy
+Thoracic aortic dissection
+Triple negative breast cancer
+Tuberculosis
+Type2 diabetes mellitus
+vascular endothelial dysfunction

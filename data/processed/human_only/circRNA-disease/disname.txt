@@ -1,0 +1,40 @@
+active pulmonary tuberculosis
+acute myeloid leukemia
+alzheimer
+atherosclerosis
+basal cell carcinoma
+bladder cancer
+breast cancer
+cardiac senescence
+carotid disease and ischemic stroke
+cervical cancer
+chronic thromboembolic pulmonary hypertension
+clear cell renal cell carcinoma
+colorectal cancer
+coronary artery disease
+cutaneous squamous cell carcinoma
+diabetes mellitus
+esophageal squamous cell carcinoma
+gastric cancer
+glioma
+hepatocellular carcinoma
+Hirschsprung disease
+hypertensive
+hypopharyngeal squamous cell carcinoma
+laryngeal squamous cell cancer
+leukemia
+liver cancer
+liver fibrosis
+lung cancer
+major depressive disorder
+moyamoya
+multiple sclerosis
+oral squamous cell carcinomas
+osteoarthritis
+osteosarcoma
+pancreatic ductal adenocarcinoma
+papillary thyroid carcinoma
+prostate cancer
+radioresistant esophageal cancer cells
+rheumatoid arthritis
+vascular endothelial dysfunction
